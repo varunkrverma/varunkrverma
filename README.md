@@ -8,9 +8,9 @@
   <a href="https://github.com/varunkrverma">
     <img src="https://img.shields.io/badge/GitHub-varunkrverma-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <!-- Add your links below and remove the comments -->
-  <!-- <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a> -->
-  <!-- <a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a> -->
+  <a href="mailto:varunkrverma2024@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </p>
 
 ---
@@ -18,6 +18,8 @@
 ## 🛡️ About Me
 
 - 🎓 I'm a **Cybersecurity student** passionate about offensive and defensive security.
+- 💻 Pursuing **B.Sc. in Information Technology** at **Ranchi University (Doranda College)**.
+- 📍 Based in **Ranchi, Jharkhand, India**.
 - 🔍 Currently sharpening my skills in **network security, web application security, and threat analysis**.
 - 🧪 I enjoy solving **CTFs**, building **home labs**, and breaking things (ethically) to learn how to fix them.
 - 🐧 Comfortable with **Linux** and always exploring new tools and techniques.
@@ -78,11 +80,13 @@
 
 ## 📫 Get in Touch
 
-<p align="left">
-  <!-- Replace with your real links -->
-  <a href="https://github.com/varunkrverma">GitHub</a>
-  <!-- · <a href="https://www.linkedin.com/in/YOUR-LINKEDIN">LinkedIn</a> -->
-  <!-- · <a href="mailto:YOUR-EMAIL@example.com">Email</a> -->
+<p align="center">
+  <a href="https://github.com/varunkrverma">
+    <img src="https://img.shields.io/badge/GitHub-varunkrverma-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="mailto:varunkrverma2024@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-varunkrverma2024-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
 </p>
 
 ---
